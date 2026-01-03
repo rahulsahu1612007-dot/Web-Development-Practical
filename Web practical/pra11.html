@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<input id="a" type="number" placeholder="Enter first number">
+<input id="b" type="number" placeholder="Enter second number">
+<button onclick="calc()">Calculate</button>
+<p id="out"></p>
+
+<script>
+function calc(){
+  let x = Number(document.getElementById("a").value);
+  let y = Number(document.getElementById("b").value);
+  document.getElementById("out").innerHTML =
+    "Sum=" + (x+y) + " Diff=" + (x-y) + " Prod=" + (x*y) + " Quot=" + (x/y);
+}
+</script>
+</body>
+</html>

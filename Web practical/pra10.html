@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Div and Span Layout Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+
+    .header {
+      background-color: #e31818;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .navbar {
+      background-color: #1f1bfd;
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    .navbar span {
+      display: inline-block;
+      margin: 0 15px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .navbar span:hover {
+      text-decoration: underline;
+    }
+
+    .content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      padding: 20px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      margin: 10px;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .footer {
+      background-color: #c11518;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 20px;
+    }
+
+    .highlight {
+      color: #4b4e52;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Div and Span Element layout</h1>
+  </div>
+
+  <div class="navbar">
+    <span>Home</span>
+    <span>About</span>
+    <span>Services</span>
+    <span>Contact</span>
+  </div>
+
+  <div class="content">
+    <div class="box">
+      <h3>Box 1</h3>
+      <p>This is a content box created using <span class="highlight">div</span> element.</p>
+    </div>
+
+    <div class="box">
+      <h3>Box 2</h3>
+      <p>Here we used <span class="highlight">span</span> to highlight text inside a paragraph.</p>
+    </div>
+
+    <div class="box">
+      <h3>Box 3</h3>
+      <p>Multiple divs are used for layout and structure.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>© 2025 Example Layout using Div and Span</p>
+  </div>
+
+</body>
+</html>
